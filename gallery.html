@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="">
+  <meta name="theme-color" content="#08080a">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="">
+  <meta property="og:description" content="">
+  <meta property="og:image" content="">
+  <meta property="og:url" content="">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>Gallery — Aurum</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Syne:wght@400;500;600;700&family=Manrope:wght@300;400;500;600&display=swap">
+</head>
+<body class="page-gallery">
+  <a href="#main" class="skip-link">Skip to content</a>
+
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo" data-config="brand.logoText">AURUM</a>
+      <nav class="nav" id="nav" aria-label="Main navigation">
+        <ul class="nav__list" data-nav-links></ul>
+      </nav>
+      <a href="index.html#contact" class="btn btn--sm btn--primary header__cta" data-config="nav.cta.label">Get Started</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+    <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+      <ul class="mobile-nav__list" data-nav-links-mobile></ul>
+      <a href="index.html#contact" class="btn btn--primary mobile-nav__cta" data-config="nav.cta.label">Get Started</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="gallery-page-hero">
+      <div class="container gallery-page-hero__inner reveal">
+        <a href="index.html" class="gallery-page-hero__back btn btn--ghost btn--sm" data-gallery-back>
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M10 12L6 8l4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>Back to Home</span>
+        </a>
+        <p class="section__eyebrow" data-config="gallery.eyebrow">Gallery</p>
+        <h1 class="gallery-page-hero__title" data-config="gallery.title">Curated Visuals</h1>
+        <p class="gallery-page-hero__subtitle" data-config="gallery.subtitle"></p>
+      </div>
+    </section>
+
+    <section class="section gallery-page" aria-label="Image gallery">
+      <div class="container">
+        <div class="gallery-page__grid" data-gallery-full></div>
+      </div>
+    </section>
+
+    <section class="cta-banner cta-banner--compact" aria-label="Call to action">
+      <div class="cta-banner__bg"></div>
+      <div class="container cta-banner__inner reveal">
+        <h2 class="cta-banner__title" data-config="ctaBanner.title">Ready to Elevate Your Brand?</h2>
+        <a href="index.html#contact" class="btn btn--primary btn--lg" data-config="ctaBanner.primaryCta.label">Start Now</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="index.html" class="logo logo--footer" data-config="brand.logoText">AURUM</a>
+        <p class="footer__tagline" data-config="brand.footerText"></p>
+      </div>
+      <div class="footer__columns" data-footer-columns></div>
+    </div>
+    <div class="container footer__bottom">
+      <p>&copy; <span data-config="brand.year"></span> <span data-config="brand.name">Aurum</span>. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="">
+  <meta name="theme-color" content="#08080a">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="">
+  <meta property="og:description" content="">
+  <meta property="og:image" content="">
+  <meta property="og:url" content="">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>Aurum</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Syne:wght@400;500;600;700&family=Manrope:wght@300;400;500;600&display=swap">
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to content</a>
+
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo" data-config="brand.logoText">AURUM</a>
+      <nav class="nav" id="nav" aria-label="Main navigation">
+        <ul class="nav__list" data-nav-links></ul>
+      </nav>
+      <a href="#contact" class="btn btn--sm btn--primary header__cta" data-config="nav.cta.label">Get Started</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+    <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+      <ul class="mobile-nav__list" data-nav-links-mobile></ul>
+      <a href="#contact" class="btn btn--primary mobile-nav__cta" data-config="nav.cta.label">Get Started</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="hero" aria-label="Hero">
+      <div class="hero__bg">
+        <div class="hero__bg-image" data-hero-bg></div>
+        <div class="hero__overlay"></div>
+        <div class="hero__grain"></div>
+      </div>
+      <div class="hero__content container">
+        <p class="hero__eyebrow reveal" data-config="hero.eyebrow">Premium Business Template</p>
+        <h1 class="hero__title">
+          <span class="hero__title-line reveal" data-config="hero.title">Where Vision</span>
+          <span class="hero__title-line hero__title-line--accent reveal" data-config="hero.titleAccent">Meets Excellence</span>
+        </h1>
+        <p class="hero__subtitle reveal" data-config="hero.subtitle"></p>
+        <div class="hero__actions reveal">
+          <a href="#contact" class="btn btn--primary btn--lg" data-config="hero.primaryCta.label">Start Your Journey</a>
+          <a href="#services" class="btn btn--ghost btn--lg" data-config="hero.secondaryCta.label">Explore Services</a>
+        </div>
+      </div>
+      <div class="hero__scroll">
+        <span data-config="hero.scrollHint">Scroll to discover</span>
+        <div class="hero__scroll-line"></div>
+      </div>
+      <div class="hero__parallax-layer" aria-hidden="true"></div>
+    </section>
+
+    <!-- About -->
+    <section class="section about" id="about">
+      <div class="container about__grid">
+        <div class="about__media reveal">
+          <div class="about__image-wrap">
+            <img src="" alt="" class="about__image" data-about-image loading="lazy">
+            <div class="about__image-frame"></div>
+          </div>
+        </div>
+        <div class="about__content">
+          <p class="section__eyebrow reveal" data-config="about.eyebrow">About</p>
+          <h2 class="section__title reveal" data-config="about.title">Built for Brands That Lead</h2>
+          <p class="section__text reveal" data-config="about.description"></p>
+          <p class="section__text section__text--muted reveal" data-config="about.secondaryText"></p>
+          <ul class="about__features" data-about-features></ul>
+          <a href="#services" class="btn btn--outline reveal" data-config="about.cta.label">Learn More</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section services" id="services">
+      <div class="container">
+        <header class="section__header section__header--center reveal">
+          <p class="section__eyebrow" data-config="services.eyebrow">Services</p>
+          <h2 class="section__title" data-config="services.title">What We Deliver</h2>
+          <p class="section__subtitle" data-config="services.subtitle"></p>
+        </header>
+        <div class="services__grid" data-services-grid></div>
+      </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="section stats" id="stats" aria-label="Statistics">
+      <div class="container">
+        <header class="section__header section__header--center reveal">
+          <p class="section__eyebrow" data-config="stats.eyebrow">Impact</p>
+          <h2 class="section__title" data-config="stats.title">Numbers That Speak</h2>
+        </header>
+        <div class="stats__grid" data-stats-grid></div>
+      </div>
+    </section>
+
+    <!-- Gallery Preview -->
+    <section class="section gallery-preview" id="gallery-preview">
+      <div class="container">
+        <header class="section__header reveal">
+          <p class="section__eyebrow" data-config="galleryPreview.eyebrow">Gallery</p>
+          <h2 class="section__title" data-config="galleryPreview.title">Visual Excellence</h2>
+          <p class="section__subtitle" data-config="galleryPreview.subtitle"></p>
+        </header>
+        <div class="gallery-preview__grid" data-gallery-preview></div>
+        <div class="gallery-preview__cta reveal">
+          <a href="gallery.html" class="btn btn--outline" data-config="galleryPreview.cta.label">View Full Gallery</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section testimonials" id="testimonials">
+      <div class="container">
+        <header class="section__header section__header--center reveal">
+          <p class="section__eyebrow" data-config="testimonials.eyebrow">Testimonials</p>
+          <h2 class="section__title" data-config="testimonials.title">Trusted by Leaders</h2>
+        </header>
+        <div class="testimonials__slider" data-testimonials></div>
+        <div class="testimonials__dots" data-testimonials-dots aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="section pricing" id="pricing">
+      <div class="container">
+        <header class="section__header section__header--center reveal">
+          <p class="section__eyebrow" data-config="pricing.eyebrow">Membership</p>
+          <h2 class="section__title" data-config="pricing.title">Choose Your Plan</h2>
+          <p class="section__subtitle" data-config="pricing.subtitle"></p>
+        </header>
+        <div class="pricing__grid" data-pricing-grid></div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section faq" id="faq">
+      <div class="container faq__container">
+        <header class="section__header reveal">
+          <p class="section__eyebrow" data-config="faq.eyebrow">FAQ</p>
+          <h2 class="section__title" data-config="faq.title">Common Questions</h2>
+        </header>
+        <div class="faq__list" data-faq-list role="list"></div>
+      </div>
+    </section>
+
+    <!-- CTA Banner -->
+    <section class="cta-banner" id="cta-banner" aria-label="Call to action">
+      <div class="cta-banner__bg"></div>
+      <div class="container cta-banner__inner reveal">
+        <h2 class="cta-banner__title" data-config="ctaBanner.title">Ready to Elevate Your Brand?</h2>
+        <p class="cta-banner__subtitle" data-config="ctaBanner.subtitle"></p>
+        <div class="cta-banner__actions">
+          <a href="#contact" class="btn btn--primary btn--lg" data-config="ctaBanner.primaryCta.label">Start Now</a>
+          <a href="#pricing" class="btn btn--ghost btn--lg" data-config="ctaBanner.secondaryCta.label">View Pricing</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact" id="contact">
+      <div class="container contact__grid">
+        <div class="contact__info reveal">
+          <p class="section__eyebrow" data-config="contact.eyebrow">Contact</p>
+          <h2 class="section__title" data-config="contact.title">Let's Connect</h2>
+          <p class="section__subtitle" data-config="contact.subtitle"></p>
+          <ul class="contact__details">
+            <li>
+              <span class="contact__label">Email</span>
+              <a href="" data-contact-email>hello@yourbrand.com</a>
+            </li>
+            <li>
+              <span class="contact__label">Phone</span>
+              <a href="" data-contact-phone>+1 (000) 000-0000</a>
+            </li>
+            <li>
+              <span class="contact__label">Location</span>
+              <span data-contact-address>Your City, Country</span>
+            </li>
+          </ul>
+          <div class="contact__social" data-social-links></div>
+        </div>
+        <form class="contact__form reveal" id="contactForm" novalidate>
+          <div class="form-group">
+            <input type="text" id="name" name="name" required autocomplete="name" data-placeholder="contact.form.namePlaceholder">
+            <label for="name">Name</label>
+          </div>
+          <div class="form-group">
+            <input type="email" id="email" name="email" required autocomplete="email" data-placeholder="contact.form.emailPlaceholder">
+            <label for="email">Email</label>
+          </div>
+          <div class="form-group">
+            <textarea id="message" name="message" rows="5" required data-placeholder="contact.form.messagePlaceholder"></textarea>
+            <label for="message">Message</label>
+          </div>
+          <button type="submit" class="btn btn--primary btn--lg btn--full" data-config="contact.form.submitLabel">Send Message</button>
+          <p class="form-success" id="formSuccess" hidden data-config="contact.form.successMessage"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="index.html" class="logo logo--footer" data-config="brand.logoText">AURUM</a>
+        <p class="footer__tagline" data-config="brand.footerText"></p>
+      </div>
+      <div class="footer__columns" data-footer-columns></div>
+    </div>
+    <div class="container footer__bottom">
+      <p>&copy; <span data-config="brand.year"></span> <span data-config="brand.name">Aurum</span>. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
